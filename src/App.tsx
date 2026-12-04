@@ -1445,6 +1445,72 @@ const CASE_STUDIES = [
       scopeSummary: 'AI-assisted academic coursework with a supplied notebook scaffold and synthetic data. Evaluation covered complete records from two education cohorts. The results apply to the offline prototype.'
     },
     validationLessons: 'Reweighing narrowed two error-rate gaps while the higher-budget prediction remained much less frequent for the High School cohort. False positives rose from 6 to 166 and false negatives fell from 47 to 1. The model card recommends keeping evaluation offline until representative data are available and proposes manual price selection and an option to turn personalisation off.'
+  },
+  {
+    id: 'cs-18',
+    code: 'CS-18',
+    category: 'ai',
+    accent: 'emerald',
+    domainBadge: 'PYTHON DATA ANALYSIS & TRANSFORMER CLASSIFICATION',
+    title: 'AI Programming with Python (ND089): Data Analysis and Transformer Sentiment',
+    subtitle: 'Two passed Udacity projects covering Amazon Electronics data and IMDb sentiment classification.',
+    stack: ['Python', 'Jupyter', 'pandas', 'Parquet', 'PyTorch', 'BERT Tokenisation', 'Transformers'],
+    headlineMetric: '2 Passed Projects',
+    headlineMetricLabel: 'ND089 · Udacity classroom reviews',
+    certName: 'AI Programming with Python',
+    certUrl: 'https://www.udacity.com/certificate/e/9e4db084-efc4-11f1-9271-a3e11c92269d',
+    narrative: {
+      context: 'Two independent projects use supplied Udacity notebooks to demonstrate data preparation, analysis and model evaluation.',
+      objective: 'Produce a traceable Electronics product analysis and test whether a trained IMDb classifier meets the project accuracy threshold.',
+      execution: [
+        'A Data-Driven Approach to AI and Python. Streamed separate 100-record review and metadata samples. Filtered products with a valid price and an average rating of at least 4.5, then reopened and compared the exported CSV and Parquet files.',
+        'Transformers for Movie Review Sentiment Analysis. Adapted the supplied DemoGPT model for binary classification with BERT subword tokenisation. Trained on 22,500 IMDb reviews and selected the checkpoint using a separate 2,500-review validation split.'
+      ],
+      outcome: 'Udacity marked both projects Passed on 4 December 2026. The Electronics analysis retained 21 products, of which 12 had an average rating of at least 4.7. The reloaded sentiment checkpoint achieved 77.104% accuracy on all 25,000 official held-out IMDb reviews.'
+    },
+    diagramConfig: {
+      title: 'ND089: Two independent Python workflows',
+      subtitleLine1: 'The Electronics project checks a sampled analysis and data exports.',
+      subtitleLine2: 'The IMDb project checks a saved classifier on the official held-out split.',
+      orchestratorLabel: 'COURSEWORK INPUTS, EXECUTION AND VALIDATION',
+      entryNode: { label: 'Coursework Inputs', sub: '(Assigned Data)', color: '#7C3AED', icon: 'api' },
+      topServices: [
+        { label: 'Electronics', sub: '(Review and Metadata Samples)', color: '#059669', icon: 'search' },
+        { label: 'Product Analysis', sub: '(Filters and Exports)', color: '#059669', icon: 'metrics' },
+        { label: 'IMDb', sub: '(Train, Validation and Test)', color: '#059669', icon: 'search' },
+        { label: 'Sentiment Model', sub: '(DemoGPT / PyTorch)', color: '#059669', icon: 'ai' },
+        { label: 'Udacity Review', sub: '(Separate Submissions)', color: '#7C3AED', icon: 'shield' }
+      ],
+      flowSteps: [
+        { line1: 'Load the', line2: 'assigned data', line3: 'for each task' },
+        { line1: 'Inspect records', line2: 'or create IMDb', line3: 'data splits' },
+        { line1: 'Filter products', line2: 'or train the', line3: 'classifier' },
+        { line1: 'Check exports', line2: 'or test the', line3: 'checkpoint' },
+        { line1: 'Preserve outputs', line2: 'and record the', line3: 'project review' }
+      ],
+      branchLabel: 'Validate each result',
+      returnStep1: { line1: 'Reopen the two', line2: 'product exports' },
+      returnStep2: { line1: 'Reload and test', line2: 'the checkpoint' },
+      rightModelNode: { label: 'Sentiment Model', sub: '(Binary Classifier)', color: '#059669', icon: 'ai' },
+      bottomStoreNode: { label: 'Evidence Pack', sub: '(Notebooks, Exports and Model)', color: '#7C3AED', icon: 'lock' }
+    },
+    evidence: {
+      credential: 'AI Programming with Python (Udacity, issued 4 December 2026)',
+      deliverables: [
+        'Electronics analysis notebook with 41 completed code cells, six figures, written reflections and matching CSV and Parquet product exports.',
+        'IMDb sentiment notebook with 38 completed code cells, three training epochs and the saved model checkpoint selected at 80.88% validation accuracy.',
+        'Two separate Passed project records in Udacity Classroom.'
+      ],
+      filesIncluded: [
+        'ND089_Project_1_Amazon_Reviews.zip',
+        'top_products.csv',
+        'top_products.parquet',
+        'user_inputs.txt',
+        'ND089_Project_2_Movie_Sentiment.zip'
+      ],
+      scopeSummary: 'AI-assisted academic coursework using supplied starters and assigned datasets. Electronics findings describe the sampled records. The sentiment result comes from the local CPU evaluation of the saved checkpoint on the official IMDb split.'
+    },
+    validationLessons: 'The Electronics notebook reopened both exports and verified that the 21 rows matched. The sentiment notebook selected the final checkpoint on validation data before testing it on 25,000 held-out reviews. Its 77.104% test accuracy exceeded the project threshold of 75%. The IMDb benchmark does not establish performance on other review sources.'
   }
 ];
 
@@ -1486,6 +1552,13 @@ type CredentialDirectoryEntry = {
 };
 
 const UDACITY_CERTIFICATES = [
+  {
+    title: 'AI Programming with Python',
+    programCode: 'ND089',
+    date: 'Dec 4, 2026',
+    category: 'Artificial Intelligence',
+    url: 'https://www.udacity.com/certificate/e/9e4db084-efc4-11f1-9271-a3e11c92269d'
+  },
   {
     title: 'Ethics in AI for AI Masters Program',
     programCode: 'ND7999',
@@ -2625,6 +2698,21 @@ const PROJECT_VIEWS = [
     "metricLabel": "Target fairness measures within tolerance · offline evaluation",
     "contribution": "AI-assisted notebook, cohort analysis, model card and plots for a supplied Udacity assessment. The project passed classroom review.",
     "decision": "Keep the prototype offline while selection disparity persists. Preserve a manual price-range option and an opt-out."
+  },
+  {
+    "id": "cs-18",
+    "shortTitle": "Python data analysis and sentiment",
+    "summary": "Two passed Udacity projects with a reproducible Electronics product analysis and an IMDb transformer classifier.",
+    "scopeLabel": "AI-assisted Udacity coursework · supplied starters",
+    "flowLabel": "Independent projects",
+    "flowNodes": [
+      "Amazon Electronics analysis",
+      "IMDb sentiment classifier"
+    ],
+    "metricValue": "77.104%",
+    "metricLabel": "IMDb accuracy · 25,000 official held-out reviews",
+    "contribution": "AI-assisted implementation, notebook execution and packaging. Udacity separately reviewed both submissions.",
+    "decision": "Verify the analysis by reopening both exports. Select the classifier checkpoint on validation data before evaluating the held-out IMDb split."
   }
 ];
 
