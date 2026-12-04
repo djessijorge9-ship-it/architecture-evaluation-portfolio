@@ -1377,6 +1377,74 @@ const CASE_STUDIES = [
       scopeSummary: 'The classroom records confirm each project passed. The method summaries follow the course instructions. The test and experiment counts come from the forward-planning review alone.'
     },
     validationLessons: 'Udacity accepted all four submissions. Part-of-Speech Tagging (HMM) was submitted on 22 October 2026, Diagonal Sudoku Solver and Adversarial Game Playing Agent on 23 October, and Forward-Planning Agent on 16 November. The forward-planning reviewer reported 35 of 35 tests passed and verified a 32-row experiment with charts. The other three reviews each assessed a different output, including a grid that satisfies its constraints, a move chosen under adversarial search and a tag sequence for the input words.'
+  },
+  {
+    id: 'cs-17',
+    code: 'CS-17',
+    category: 'ai',
+    accent: 'emerald',
+    domainBadge: 'RESPONSIBLE AI, FAIRNESS & MODEL DOCUMENTATION',
+    title: 'AI Ethics for Personalized Budget Prediction (ND7999)',
+    subtitle: 'An offline fairness evaluation and model card for a hypothetical activity recommender.',
+    stack: ['Python', 'Jupyter', 'scikit-learn', 'AIF360', 'Logistic Regression', 'Model Cards'],
+    headlineMetric: '3 of 4 Fairness Measures',
+    headlineMetricLabel: 'Within project tolerance · 20,692 held-out synthetic records',
+    certName: 'Ethics in AI for AI Masters Program',
+    certUrl: 'https://www.udacity.com/certificate/e/07066bd4-efb1-11f1-86fe-270b29bd2de5',
+    narrative: {
+      context: 'The supplied Udacity project uses synthetic records to estimate whether a budget reaches $300 and suggest an activity price range.',
+      objective: 'Compare prediction errors and selection rates across education cohorts, then document the trade-offs and safeguards for a prototype.',
+      execution: [
+        'Filtered 300,000 synthetic records to 156,317 complete records and 103,459 eligible for the two-cohort audit.',
+        'Compared Gaussian naive Bayes and logistic regression. Applied AIF360 reweighing to training data and selected a threshold on a separate validation split.',
+        'Evaluated baseline and mitigated models on the same 20,692 held-out records, then documented cohort rates, confusion matrices and feature importance in a model card.'
+      ],
+      outcome: 'Three of the four target fairness measures were within 0.05 of zero. Equal opportunity difference moved from −1.0000 to −0.0213 while balanced accuracy moved from 99.79% to 98.45%. Statistical parity difference remained −0.9540. Udacity marked the project Passed on 4 December 2026.'
+    },
+    diagramConfig: {
+      title: 'ND7999: Offline fairness evaluation',
+      subtitleLine1: 'The baseline and mitigated models were compared on the same held-out synthetic records.',
+      subtitleLine2: 'The audit tracked prediction quality, cohort errors and differences in selection rates.',
+      orchestratorLabel: 'MODEL DEVELOPMENT AND FAIRNESS EVALUATION',
+      entryNode: { label: 'Synthetic Records', sub: '(Course Dataset)', color: '#7C3AED', icon: 'api' },
+      topServices: [
+        { label: 'Cohort Filter', sub: '(Eligible Records)', color: '#059669', icon: 'search' },
+        { label: 'Baseline Model', sub: '(Logistic Regression)', color: '#059669', icon: 'ai' },
+        { label: 'Reweighing', sub: '(AIF360)', color: '#059669', icon: 'ai' },
+        { label: 'Held-out Audit', sub: '(Cohort Metrics)', color: '#059669', icon: 'metrics' },
+        { label: 'Model Card', sub: '(Use and Limits)', color: '#7C3AED', icon: 'shield' }
+      ],
+      flowSteps: [
+        { line1: 'Filter complete', line2: 'and eligible', line3: 'records' },
+        { line1: 'Fit baseline', line2: 'on training', line3: 'data' },
+        { line1: 'Reweigh training', line2: 'and validate', line3: 'the threshold' },
+        { line1: 'Compare both', line2: 'models on', line3: 'held-out data' },
+        { line1: 'Document gaps', line2: 'and proposed', line3: 'safeguards' }
+      ],
+      branchLabel: 'Review remaining disparity',
+      returnStep1: { line1: 'Inspect cohort', line2: 'errors and rates' },
+      returnStep2: { line1: 'Record limits', line2: 'and opt-out' },
+      rightModelNode: { label: 'Budget Classifier', sub: '(Logistic Regression)', color: '#059669', icon: 'ai' },
+      bottomStoreNode: { label: 'Evidence Pack', sub: '(Notebook, Card and Plots)', color: '#7C3AED', icon: 'lock' }
+    },
+    evidence: {
+      credential: 'Ethics in AI for AI Masters Program (Udacity, issued 4 December 2026)',
+      deliverables: [
+        'Executed Jupyter notebook with baseline and mitigated results, education-cohort metrics and threshold selection.',
+        'HTML model card and four figures covering model accuracy, confusion matrix, grouped feature importance and education-cohort performance.',
+        'Passed Udacity project review confirming the notebook, model card and visualisations.'
+      ],
+      filesIncluded: [
+        'AI Ethics Project -- STARTER.ipynb',
+        'model_card.html',
+        'images/accuracy_comparison.png',
+        'images/final_confusion_matrix.png',
+        'images/final_feature_importance.png',
+        'images/education_cohort_performance.png'
+      ],
+      scopeSummary: 'AI-assisted academic coursework with a supplied notebook scaffold and synthetic data. Evaluation covered complete records from two education cohorts. The results apply to the offline prototype.'
+    },
+    validationLessons: 'Reweighing narrowed two error-rate gaps while the higher-budget prediction remained much less frequent for the High School cohort. False positives rose from 6 to 166 and false negatives fell from 47 to 1. The model card recommends keeping evaluation offline until representative data are available and proposes manual price selection and an option to turn personalisation off.'
   }
 ];
 
@@ -1418,6 +1486,13 @@ type CredentialDirectoryEntry = {
 };
 
 const UDACITY_CERTIFICATES = [
+  {
+    title: 'Ethics in AI for AI Masters Program',
+    programCode: 'ND7999',
+    date: 'Dec 4, 2026',
+    category: 'Responsible AI',
+    url: 'https://www.udacity.com/certificate/e/07066bd4-efb1-11f1-86fe-270b29bd2de5'
+  },
   {
     title: 'Artificial Intelligence Nanodegree',
     programCode: 'ND898',
@@ -2532,6 +2607,24 @@ const PROJECT_VIEWS = [
     "metricLabel": "Separate Udacity ND898 project reviews",
     "contribution": "The submitted coursework earned four separate Passed results in Udacity Classroom.",
     "decision": "Match the algorithm and validation checks to the problem’s constraints, actions, opponents or sequence of observations."
+  },
+  {
+    "id": "cs-17",
+    "shortTitle": "Fairness in budget prediction",
+    "summary": "Offline fairness audit of a synthetic budget classifier, with AIF360 mitigation, held-out metrics and an HTML model card.",
+    "scopeLabel": "AI-assisted Udacity coursework · synthetic data",
+    "flowLabel": "Evaluation workflow",
+    "flowNodes": [
+      "Synthetic records",
+      "Baseline",
+      "Reweighing",
+      "Held-out audit",
+      "Model card"
+    ],
+    "metricValue": "3 of 4",
+    "metricLabel": "Target fairness measures within tolerance · offline evaluation",
+    "contribution": "AI-assisted notebook, cohort analysis, model card and plots for a supplied Udacity assessment. The project passed classroom review.",
+    "decision": "Keep the prototype offline while selection disparity persists. Preserve a manual price-range option and an opt-out."
   }
 ];
 
