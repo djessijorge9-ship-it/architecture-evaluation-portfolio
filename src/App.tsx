@@ -107,7 +107,7 @@ const CORE_CAPABILITIES = [
 ];
 
 // ============================================================================
-// DATA: 14 SYSTEM CASE STUDIES (CS-01 TO CS-14 | CLEAN EXECUTIVE FORMAT)
+// DATA: 15 SYSTEM CASE STUDIES (CS-01 TO CS-14 AND CS-16)
 // ============================================================================
 const CASE_STUDIES = [
   {
@@ -1317,6 +1317,66 @@ const CASE_STUDIES = [
       scopeSummary: 'Three independent accepted ND082 academic projects. The checksum identifies the complete programme evidence ZIP. P01’s original authoring contribution is unresolved; P02/P03 retain documented Codex assistance and supplied-product attribution. Private-VM checks, resource-group policy, 59-check delivery records, API/browser/load cohorts and policy remnants retain their own limits. Earlier failed cart JUnit and some startup-tracker detail are missing; current Azure state, financial-model accuracy and production reliability were not validated.'
     },
     validationLessons: 'Three Azure implementations were checked independently. Infrastructure logs record a 21-resource apply, private-VM HTTP checks and 21-resource destroy, with network and resource-group policy limits retained. P01’s specific authoring history remains unresolved; Codex implementation and correction are documented for P02/P03. When Azure rejected the release pipeline’s ingestion transform, Codex traced the error to unsupported `coalesce`, changed timestamp parsing and verified three published Selenium logs. Release evidence retains 201 API assertions, three browser workflows and separately counted small load tests. CI/CD separately binds 59 checks and a correlated HTTP 200 prediction to one demonstrated commit. Provider diagnostics and run-specific readbacks support narrower conclusions than green summaries, resource names or reviewer acceptance. Supplied applications, mocked checks and retained policy objects remain separately scoped, without current-availability, production-SLA or whole-account cleanup claims.'
+  },
+  {
+    id: 'cs-16',
+    code: 'CS-16',
+    category: 'ai',
+    accent: 'emerald',
+    domainBadge: 'CONSTRAINT SOLVING, PLANNING, GAME SEARCH & NLP',
+    title: 'Artificial Intelligence Nanodegree (ND898): Search, Planning and Sequence Tagging',
+    subtitle: 'Four reviewed Udacity projects covering diagonal Sudoku, symbolic planning, adversarial game search and part-of-speech tagging.',
+    stack: ['Python', 'Constraint Propagation', 'Symbolic Planning', 'Minimax & Alpha-Beta Pruning', 'Hidden Markov Models', 'Viterbi Decoding'],
+    headlineMetric: '4 Passed Projects',
+    headlineMetricLabel: 'ND898 | Udacity project reviews',
+    certName: 'Artificial Intelligence Nanodegree',
+    certUrl: 'https://www.udacity.com/certificate/e/908d39ce-cea9-11f1-a65b-972d55011c68',
+    narrative: {
+      context: 'Four coursework projects explore how the structure of a problem determines the choice of algorithm and the evidence needed to assess the result.',
+      objective: 'Solve a constrained puzzle, generate a goal-directed action sequence, choose moves against an opponent and label words in a sentence.',
+      execution: [
+        'Diagonal Sudoku Solver. Propagate row, column, box and diagonal constraints, then search remaining candidate assignments. Passed on 23 October 2026.',
+        'Forward-Planning Agent. Model states, action preconditions and effects, then search forward for a sequence that reaches the goal. Passed on 16 November 2026.',
+        'Adversarial Game Playing Agent. Compare moves with minimax search and prune branches that cannot affect the decision. Passed on 23 October 2026.',
+        'Part-of-Speech Tagging (HMM). Estimate tag transitions and word emissions and use Viterbi decoding to select the most likely tag sequence. Passed on 22 October 2026.'
+      ],
+      outcome: 'Udacity marked all four classroom projects Passed and issued the Artificial Intelligence Nanodegree on 4 December 2026. The forward-planning reviewer reported 35 of 35 tests passed and verified the 32-row experiment and its charts.'
+    },
+    diagramConfig: {
+      title: 'ND898: Four independent AI workflows',
+      subtitleLine1: 'The coursework spans a constraint problem, a planning problem, a competitive game and a sequence labelling task.',
+      subtitleLine2: 'Each project has its own problem representation and review outcome.',
+      orchestratorLabel: 'PROBLEM REPRESENTATION, ALGORITHM AND REVIEW',
+      entryNode: { label: 'Coursework Input', sub: '(Separate Tasks)', color: '#7C3AED', icon: 'api' },
+      topServices: [
+        { label: 'Sudoku', sub: '(Constraints)', color: '#059669', icon: 'search' },
+        { label: 'Forward Planning', sub: '(Symbolic Actions)', color: '#059669', icon: 'ai' },
+        { label: 'Game Playing', sub: '(Minimax)', color: '#059669', icon: 'ai' },
+        { label: 'POS Tagging', sub: '(HMM / Viterbi)', color: '#059669', icon: 'metrics' },
+        { label: 'Udacity Review', sub: '(Each Submission)', color: '#7C3AED', icon: 'shield' }
+      ],
+      flowSteps: [
+        { line1: 'Select one of', line2: 'four coursework', line3: 'problems' },
+        { line1: 'Represent grid,', line2: 'state, game tree', line3: 'or word sequence' },
+        { line1: 'Apply the', line2: 'project-specific', line3: 'algorithm' },
+        { line1: 'Produce a solution,', line2: 'plan, move or', line3: 'tag sequence' },
+        { line1: 'Review against', line2: 'the corresponding', line3: 'course rubric' }
+      ],
+      branchLabel: 'Result check',
+      returnStep1: { line1: 'Check the result', line2: 'against task rules' },
+      returnStep2: { line1: 'Record the project', line2: 'review outcome' },
+      rightModelNode: { label: 'Task Method', sub: '(Selected per Project)', color: '#059669', icon: 'ai' },
+      bottomStoreNode: { label: 'Classroom Reviews', sub: '(4 Projects Passed)', color: '#7C3AED', icon: 'lock' }
+    },
+    evidence: {
+      credential: 'Artificial Intelligence Nanodegree (Udacity, issued 4 December 2026)',
+      deliverables: [
+        'Udacity classroom Passed records and accepted reviews for all four projects.',
+        'Forward-planning reviewer findings covering 35 passing tests plus the 32-row experiment and associated charts.'
+      ],
+      scopeSummary: 'The classroom records confirm each project passed. The method summaries follow the course instructions. The test and experiment counts come from the forward-planning review alone.'
+    },
+    validationLessons: 'Udacity marked Part-of-Speech Tagging (HMM) Passed on 22 October 2026, Diagonal Sudoku Solver and Adversarial Game Playing Agent Passed on 23 October, and Forward-Planning Agent Passed on 16 November. The forward-planning reviewer reported 35 of 35 tests passed and verified a 32-row experiment with charts. The other three reviews each assessed a different output, including a grid that satisfies its constraints, a move chosen under adversarial search and a tag sequence for the input words.'
   }
 ];
 
@@ -2419,6 +2479,23 @@ const PROJECT_VIEWS = [
     "metricLabel": "Azure delivery and release checks · separate project runs",
     "contribution": "Documented Codex-assisted pipeline and test implementations across P02/P03. A separate infrastructure project retains private-VM apply/check/destroy records.",
     "decision": "Keep private-VM access, resource-group policy and cleanup limits explicit; pipeline, API, browser and load checks support different conclusions."
+  },
+  {
+    "id": "cs-16",
+    "shortTitle": "ND898 search, planning and tagging",
+    "summary": "Four reviewed Udacity projects in constraint solving, symbolic planning, adversarial game search and language tagging.",
+    "scopeLabel": "Udacity coursework · classroom review records",
+    "flowLabel": "Independent projects",
+    "flowNodes": [
+      "Diagonal Sudoku",
+      "Forward planning",
+      "Game agent",
+      "HMM tagging"
+    ],
+    "metricValue": "4 passed",
+    "metricLabel": "Separate Udacity ND898 project reviews",
+    "contribution": "The submitted coursework earned four separate Passed results in Udacity Classroom.",
+    "decision": "Match the algorithm and validation checks to the problem’s constraints, actions, opponents or sequence of observations."
   }
 ];
 

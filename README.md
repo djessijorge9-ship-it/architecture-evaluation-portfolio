@@ -6,7 +6,7 @@ React 18, TypeScript, Vite 8, Tailwind CSS and Lucide portfolio for cloud, AI an
 - Source: https://github.com/djessijorge9-ship-it/architecture-evaluation-portfolio
 - Hosting: the existing ChatGPT/Codex Sites project identified by .openai/hosting.json.
 
-The portfolio contains 14 systems case studies and one combined AWS security project with five independent practical areas. Project views focus on implementation, architecture and recorded validation. All 48 credential links remain accessible; the default directory highlights 43 engineering-related qualifications. The employment section displays five paid roles.
+The portfolio contains 15 systems case studies and one combined AWS security project with five independent practical areas. Project views focus on implementation, architecture and recorded validation. All 48 credential links remain accessible; the default directory highlights 43 engineering-related qualifications. The employment section displays five paid roles.
 
 Guided coursework, supplied components, coding assistance, mocked tests, simulations, historical execution and modelled comparisons retain their individual scope. The AWS programme is a Coursera Professional Certificate; it is not a claim of passing the separate AWS Security – Specialty examination. Private evidence packs and raw source archives are excluded from the website.
 
