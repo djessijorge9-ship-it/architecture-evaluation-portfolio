@@ -1335,10 +1335,10 @@ const CASE_STUDIES = [
       context: 'Four coursework projects explore how the structure of a problem determines the choice of algorithm and the evidence needed to assess the result.',
       objective: 'Solve a constrained puzzle, generate a goal-directed action sequence, choose moves against an opponent and label words in a sentence.',
       execution: [
-        'Diagonal Sudoku Solver. Propagate row, column, box and diagonal constraints, then search remaining candidate assignments. Passed on 23 October 2026.',
-        'Forward-Planning Agent. Model states, action preconditions and effects, then search forward for a sequence that reaches the goal. Passed on 16 November 2026.',
-        'Adversarial Game Playing Agent. Compare moves with minimax search and prune branches that cannot affect the decision. Passed on 23 October 2026.',
-        'Part-of-Speech Tagging (HMM). Estimate tag transitions and word emissions and use Viterbi decoding to select the most likely tag sequence. Passed on 22 October 2026.'
+        'Diagonal Sudoku Solver. Propagate row, column, box and diagonal constraints, then search remaining candidate assignments. Accepted submission dated 23 October 2026.',
+        'Forward-Planning Agent. Model states, action preconditions and effects, then search forward for a sequence that reaches the goal. Accepted submission dated 16 November 2026.',
+        'Adversarial Game Playing Agent. Compare moves with minimax search and prune branches that cannot affect the decision. Accepted submission dated 23 October 2026.',
+        'Part-of-Speech Tagging (HMM). Estimate tag transitions and word emissions and use Viterbi decoding to select the most likely tag sequence. Accepted submission dated 22 October 2026.'
       ],
       outcome: 'Udacity marked all four classroom projects Passed and issued the Artificial Intelligence Nanodegree on 4 December 2026. The forward-planning reviewer reported 35 of 35 tests passed and verified the 32-row experiment and its charts.'
     },
@@ -1376,7 +1376,7 @@ const CASE_STUDIES = [
       ],
       scopeSummary: 'The classroom records confirm each project passed. The method summaries follow the course instructions. The test and experiment counts come from the forward-planning review alone.'
     },
-    validationLessons: 'Udacity marked Part-of-Speech Tagging (HMM) Passed on 22 October 2026, Diagonal Sudoku Solver and Adversarial Game Playing Agent Passed on 23 October, and Forward-Planning Agent Passed on 16 November. The forward-planning reviewer reported 35 of 35 tests passed and verified a 32-row experiment with charts. The other three reviews each assessed a different output, including a grid that satisfies its constraints, a move chosen under adversarial search and a tag sequence for the input words.'
+    validationLessons: 'Udacity accepted all four submissions. Part-of-Speech Tagging (HMM) was submitted on 22 October 2026, Diagonal Sudoku Solver and Adversarial Game Playing Agent on 23 October, and Forward-Planning Agent on 16 November. The forward-planning reviewer reported 35 of 35 tests passed and verified a 32-row experiment with charts. The other three reviews each assessed a different output, including a grid that satisfies its constraints, a move chosen under adversarial search and a tag sequence for the input words.'
   }
 ];
 
@@ -1405,119 +1405,155 @@ const FEATURED_IMPLEMENTATIONS = [
 ];
 
 // ============================================================================
-// DATA: OFFICIAL VERIFIED CERTIFICATES (19 Udacity + 29 Categorized Credentials)
+// DATA: OFFICIAL VERIFIED CERTIFICATES
 // ============================================================================
+type CredentialDirectoryEntry = {
+  title: string;
+  issuer: string;
+  date: string;
+  group: string;
+  url: string;
+  programCode?: string;
+  summary?: string;
+};
+
 const UDACITY_CERTIFICATES = [
   {
+    title: 'Artificial Intelligence Nanodegree',
+    programCode: 'ND898',
+    date: 'Dec 4, 2026',
+    category: 'Artificial Intelligence',
+    url: 'https://www.udacity.com/certificate/e/908d39ce-cea9-11f1-a65b-972d55011c68'
+  },
+  {
     title: 'Cloud DevOps using Microsoft Azure Nanodegree',
+    programCode: 'ND082',
     date: 'Nov 4, 2026',
     category: 'Cloud DevOps & Azure',
     url: 'https://www.udacity.com/certificate/e/7eaa03b8-d043-11f1-bd05-3b6d8f4ec1ee'
   },
   {
     title: 'Google Agentic AI Engineer Nanodegree',
+    programCode: 'ND906',
     date: 'Nov 4, 2026',
     category: 'Agentic AI',
     url: 'https://www.udacity.com/certificate/e/abc7f810-d49d-11f1-851e-ff548a14528e'
   },
   {
     title: 'AI Ops Engineer Nanodegree',
+    programCode: 'ND907',
     date: 'Nov 2, 2026',
     category: 'AI & LLMOps',
     url: 'https://www.udacity.com/certificate/e/0d76b32a-d670-11f1-a0db-431d20b60fd0'
   },
   {
     title: 'Deep Learning Topics with Computer Vision and NLP',
+    programCode: 'CD0387',
     date: 'Nov 2, 2026',
     category: 'Deep Learning',
     url: 'https://www.udacity.com/certificate/e/861f0eca-d6fc-11f1-9833-8ff8bc1dcd72'
   },
   {
     title: 'Security Engineer Nanodegree',
+    programCode: 'ND698',
     date: 'Nov 1, 2026',
     category: 'Cloud & Security',
     url: 'https://www.udacity.com/certificate/e/622b9928-d08d-11f1-93d8-d39604a654e8'
   },
   {
     title: 'AI Engineering with Claude Nanodegree',
+    programCode: 'ND7426',
     date: 'Oct 31, 2026',
     category: 'Agentic AI',
     url: 'https://www.udacity.com/certificate/e/cc24fb94-d484-11f1-9745-7779ca96d13b'
   },
   {
     title: 'Data Engineering with Microsoft Azure Nanodegree',
+    programCode: 'ND0277',
     date: 'Oct 31, 2026',
     category: 'Data Platforms',
     url: 'https://www.udacity.com/certificate/e/14e369bc-d041-11f1-93bb-2f4e1e67bcea'
   },
   {
     title: 'AWS Cloud Architect Nanodegree',
+    programCode: 'ND063',
     date: 'Oct 30, 2026',
     category: 'Cloud Architecture',
     url: 'https://www.udacity.com/certificate/e/d2ed9638-cae4-11f1-bbfe-07a631d7ce6a'
   },
   {
     title: 'Data Engineering with AWS Nanodegree',
+    programCode: 'ND027',
     date: 'Oct 30, 2026',
     category: 'Data Platforms',
     url: 'https://www.udacity.com/certificate/e/7409073a-d07d-11f1-b53e-4b451568887b'
   },
   {
     title: 'Natural Language Processing Nanodegree',
+    programCode: 'ND892',
     date: 'Oct 25, 2026',
     category: 'AI & NLP',
     url: 'https://www.udacity.com/certificate/e/c1c1a7aa-cdaf-11f1-b6f9-8bb02a043926'
   },
   {
     title: 'Data Streaming Nanodegree (Kafka & Spark)',
+    programCode: 'ND029',
     date: 'Oct 25, 2026',
     category: 'Data Streaming',
     url: 'https://www.udacity.com/certificate/e/ce6e6422-d041-11f1-bbc9-23cf1ca0d113'
   },
   {
     title: 'Microservices at Scale using AWS & Kubernetes',
+    programCode: 'CD12355',
     date: 'Oct 25, 2026',
     category: 'Cloud Architecture',
     url: 'https://www.udacity.com/certificate/e/5d8dfadc-d042-11f1-93ef-5f6905dcf04d'
   },
   {
     title: 'Computer Vision Nanodegree',
+    programCode: 'ND891',
     date: 'Oct 23, 2026',
     category: 'Deep Learning',
     url: 'https://www.udacity.com/certificate/e/9c2fe1da-cdb1-11f1-afaa-73d387b1c8b9'
   },
   {
     title: 'Deep Reinforcement Learning Nanodegree',
+    programCode: 'ND893',
     date: 'Oct 23, 2026',
     category: 'Deep Learning',
     url: 'https://www.udacity.com/certificate/e/2a76d76c-ce2c-11f1-9a30-cb3177fb5d4d'
   },
   {
     title: 'Agentic AI Engineer with LangChain & LangGraph',
+    programCode: 'ND901',
     date: 'Oct 21, 2026',
     category: 'Agentic AI',
     url: 'https://www.udacity.com/certificate/e/7f3f43c0-cd31-11f1-85d2-5797698f73c3'
   },
   {
     title: 'Deep Learning Nanodegree',
+    programCode: 'ND101',
     date: 'Oct 21, 2026',
     category: 'Deep Learning',
     url: 'https://www.udacity.com/certificate/e/38c7402a-cd3e-11f1-a421-27adc65a9265'
   },
   {
     title: 'Generative AI Nanodegree',
+    programCode: 'ND608',
     date: 'Oct 21, 2026',
     category: 'Generative AI',
     url: 'https://www.udacity.com/certificate/e/823fea76-cd71-11f1-a3e2-1f751a2fc192'
   },
   {
     title: 'Agentic AI Nanodegree',
+    programCode: 'ND900',
     date: 'Oct 21, 2026',
     category: 'Agentic AI',
     url: 'https://www.udacity.com/certificate/e/0ca6ac48-cd2e-11f1-81c4-0340813a7e5f'
   },
   {
     title: 'AWS Machine Learning Engineer Nanodegree',
+    programCode: 'ND189',
     date: 'Oct 18, 2026',
     category: 'Cloud MLOps',
     url: 'https://www.udacity.com/certificate/e/41150320-caa0-11f1-a7b7-677d26a7417a'
@@ -1773,7 +1809,7 @@ const ENTERPRISE_TIMELINE = [
     domainBadge: 'Academic AI, Cloud Architecture & Data Projects',
     accent: 'indigo',
     summary:
-      'Self-directed academic practice in cloud, AI and data systems through 19 completed Udacity Nanodegrees and courses, plus AWS, Anthropic, LangChain, IBM and EPFL study. The case studies distinguish supplied starters, coding-assistant contributions and separately recorded validation.',
+      `Self-directed academic practice in cloud, AI and data systems through ${UDACITY_CERTIFICATES.length} completed Udacity Nanodegrees and courses, plus AWS, Anthropic, LangChain, IBM and EPFL study. The case studies distinguish supplied starters, coding-assistant contributions and separately recorded validation.`,
     highlights: [
       'Explored LangGraph, Claude Agent SDK and FastAPI workflows through supplied-starter adaptations, coding-assistant implementation and project-specific tool, schema and response checks.',
       'Completed academic cloud and data implementations across AWS, five-job MLOps pipelines and Kafka/Spark/Scala coursework, with historical delivery and model-evaluation results separated by project and run.',
@@ -2586,13 +2622,20 @@ export default function App() {
   const selectedProject = CASE_STUDIES.find(c => c.id === selectedProjectId);
   const selectedView = PROJECT_VIEWS.find(c => c.id === selectedProjectId);
   const projectTabs = ['overview', 'architecture', 'validation'];
-  const certificates = useMemo(() => [
+  const certificates = useMemo<CredentialDirectoryEntry[]>(() => [
     ...UDACITY_CERTIFICATES.map(c => ({...c, issuer: 'Udacity', group: 'udacity', summary: ''})),
     ...COURSERA_AND_INDUSTRY_CERTIFICATES
   ], []);
   const isEngineeringCredential = c => c.group !== 'fintech' || c.title.includes('Data Integrations');
   const relevantCertificateCount = certificates.filter(isEngineeringCredential).length;
-  const filteredCertificates = certificates.filter(c => (certGroup === 'relevant' ? isEngineeringCredential(c) : certGroup === 'all' || c.group === certGroup) && `${c.title} ${c.issuer}`.toLowerCase().includes(certSearch.toLowerCase()));
+  const credentialQuery = certSearch.trim().toLowerCase();
+  const filteredCertificates = certificates.filter(c => {
+    const matchesGroup = certGroup === 'relevant'
+      ? isEngineeringCredential(c)
+      : certGroup === 'all' || c.group === certGroup;
+    const searchable = [c.title, c.issuer, c.programCode].join(' ').toLowerCase();
+    return matchesGroup && searchable.includes(credentialQuery);
+  });
   const portfolioProjects = [{id: 'aws-security', code: 'CS-15', category: 'cloud', title: 'AWS security engineering', stack: ['AWS', 'IAM', 'Network Firewall', 'KMS', 'DynamoDB', 'CloudWatch', 'EventBridge', 'Incident response']}, ...CASE_STUDIES];
   const filteredProjects = portfolioProjects.filter(c => (selectedCategory === 'all' || c.category === selectedCategory) && `${c.title} ${c.code} ${c.stack.join(' ')} ${PROJECT_VIEWS.find(v => v.id === c.id)?.shortTitle || ''}`.toLowerCase().includes(searchQuery.toLowerCase()));
   const visibleProjects = showAllProjects ? filteredProjects : filteredProjects.slice(0, 6);
@@ -2767,7 +2810,7 @@ export default function App() {
 
       <section id="section-credentials" className="pv-section">
         <div className="pv-credential-banner"><div><span className="pv-eyebrow">04 / Professional development</span><h2>Cloud, AI and data credentials</h2><p>Verified qualifications supporting the engineering work.</p><div className="pv-issuer-row"><span>AWS</span><span>Microsoft Azure</span><span>Google</span><span>Anthropic</span><span>IBM</span><span>EPFL</span></div></div><button className="pv-button primary" aria-expanded={directoryOpen} aria-controls="credential-directory" onClick={()=>setDirectoryOpen(!directoryOpen)}>{directoryOpen?'Close directory':'Browse credentials'}<ChevronDown className={directoryOpen?'rotated':''} aria-hidden="true" /></button></div>
-        {directoryOpen&&<div id="credential-directory" className="pv-directory"><div className="pv-filter-bar"><div className="pv-filter-pills" aria-label="Filter credentials">{[['relevant',`Cloud, AI & data (${relevantCertificateCount})`],['all','All credentials (48)'],['udacity','Udacity (19)'],...CERT_GROUPS.map(g=>[g.id,g.shortLabel])].map(([id,label])=><button key={id} className={`pv-pill ${certGroup===id?'active':''}`} aria-pressed={certGroup===id} onClick={()=>setCertGroup(id)}>{label}</button>)}</div><label className="pv-search"><Search aria-hidden="true" /><input aria-label="Search credentials" placeholder="Search credentials…" value={certSearch} onChange={e=>setCertSearch(e.target.value)} /></label></div><p className="pv-directory-count" role="status">{filteredCertificates.length} credentials</p><div className="pv-certificate-grid">{filteredCertificates.map(c=><a className="pv-certificate" key={c.url} href={c.url} target="_blank" rel="noreferrer"><span className="pv-cert-icon" aria-hidden="true"><Award /></span><span className="pv-cert-copy"><strong>{c.title}</strong><small>{c.issuer} · {c.date}</small>{c.summary&&<span>{c.summary}</span>}</span><ArrowUpRight aria-hidden="true" /><span className="pv-sr-only">Verify certificate</span></a>)}</div>{!filteredCertificates.length&&<div className="pv-empty">No credentials match this search.</div>}</div>}
+        {directoryOpen&&<div id="credential-directory" className="pv-directory"><div className="pv-filter-bar"><div className="pv-filter-pills" aria-label="Filter credentials">{[['relevant',`Cloud, AI & data (${relevantCertificateCount})`],['all',`All credentials (${certificates.length})`],['udacity',`Udacity (${UDACITY_CERTIFICATES.length})`],...CERT_GROUPS.map(g=>[g.id,g.shortLabel])].map(([id,label])=><button key={id} className={`pv-pill ${certGroup===id?'active':''}`} aria-pressed={certGroup===id} onClick={()=>setCertGroup(id)}>{label}</button>)}</div><label className="pv-search"><Search aria-hidden="true" /><input aria-label="Search credentials" placeholder="Search credentials…" value={certSearch} onChange={e=>setCertSearch(e.target.value)} /></label></div><p className="pv-directory-count" role="status">{filteredCertificates.length} credentials</p><div className="pv-certificate-grid">{filteredCertificates.map(c=><a className="pv-certificate" key={c.url} href={c.url} target="_blank" rel="noreferrer"><span className="pv-cert-icon" aria-hidden="true"><Award /></span><span className="pv-cert-copy"><strong>{c.title}</strong><small>{c.issuer}{c.programCode && ` · ${c.programCode}`} · {c.date}</small>{c.summary&&<span>{c.summary}</span>}</span><ArrowUpRight aria-hidden="true" /><span className="pv-sr-only">Verify certificate</span></a>)}</div>{!filteredCertificates.length&&<div className="pv-empty">No credentials match this search.</div>}</div>}
       </section>
 
       <section className="pv-contact"><div><span className="pv-eyebrow">Connect</span><h2>Discuss the work.<br />Explore the opportunity.</h2></div><div className="pv-actions"><a className="pv-button primary" href="https://www.linkedin.com/in/djessijorge/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight aria-hidden="true" /></a><a className="pv-button secondary" href="https://github.com/djessijorge9-ship-it/architecture-evaluation-portfolio" target="_blank" rel="noreferrer"><Github aria-hidden="true" />Portfolio source</a></div></section>
